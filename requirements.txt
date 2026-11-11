@@ -1,0 +1,22 @@
+# Deep Learning
+torch==2.15.0
+torchvision==0.29.2
+open_clip_torch==4.2.2
+
+# Data Processing
+numpy==2.4.6
+pandas==3.1.1
+Pillow==13.0.0
+scikit-learn==1.9.1
+ImageHash==4.3.2
+
+# Visualization
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Utilities
+tqdm==4.70.1
+
+# Jupyter Notebooks
+jupyter==1.1.1
+ipykernel==7.4.0
