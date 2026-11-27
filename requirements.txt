@@ -16,6 +16,7 @@ seaborn==0.13.2
 
 # Utilities
 tqdm==4.70.1
+easyocr==1.7.2
 
 # Jupyter Notebooks
 jupyter==1.1.1

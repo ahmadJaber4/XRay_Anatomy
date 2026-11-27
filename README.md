@@ -40,6 +40,7 @@ Deep Learning Project/
 ├── .gitignore
 ├── data/
 │   ├── dataset_split.csv       # THE shared train/val/test split (tracked in Git)
+│   ├── duplicate_review.csv    # tracked manual decisions for near-duplicate candidates
 │   ├── raw/                    # downloaded dataset (NOT in Git)
 │   │   └── Anatomy Dataset/
 │   │       └── Chest/ Hand/ Head/ Leg/ Neck/ Pelvis/ Teeth/
@@ -209,7 +210,7 @@ All teams complete Tasks 0-5, using **one shared test split** so all results are
 - Detect near-duplicates (perceptual hashing with `ImageHash`, or embedding similarity) and keep each duplicate group in the **same split**.
 - Create a **stratified 70 / 15 / 15** train/val/test split with a fixed seed, group-aware so duplicates don't leak. Save it as `data/dataset_split.csv` (e.g. columns `filepath`, `label`, `split`, `group_id`).
 - *Project role:* the foundation. Every later notebook loads this CSV and never makes its own split.
-- *Outputs:* `data/dataset_split.csv`, audit tables and class-distribution/duplicate figures in `results/`.
+- *Outputs:* `data/dataset_split.csv`, tracked `data/duplicate_review.csv` (manual near-duplicate decisions), and audit tables and figures in `results/`. Review non-exact candidates in the CSV by setting `confirmed_near_duplicate` to `True` or `False`; blank candidates are conservatively kept in the same split group until reviewed. Do not put this reviewed file under ignored `data/processed/`.
 
 ### Task 1: Supervised baseline (`02_supervised_cnn.ipynb`)
 
