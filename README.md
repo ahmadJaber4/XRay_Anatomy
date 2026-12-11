@@ -105,7 +105,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-Pinned stack: PyTorch / torchvision, `open_clip_torch` (CLIP + BiomedCLIP), NumPy, pandas, Pillow, scikit-learn, ImageHash (near-duplicate detection), matplotlib, seaborn, tqdm, Jupyter, ipykernel.
+Pinned stack: PyTorch / torchvision, `open_clip_torch` (CLIP + BiomedCLIP) with `transformers` (BiomedCLIP's PubMedBERT text tower), NumPy, pandas, Pillow, scikit-learn, ImageHash (near-duplicate detection), matplotlib, seaborn, tqdm, Jupyter, ipykernel.
 
 > Don't bump versions on your own. If you need a new package, add it to `requirements.txt` with a pinned version and tell the team.
 
@@ -151,7 +151,7 @@ If something fails, see [Troubleshooting](#troubleshooting).
 
 ### 7. Project status and the shared split
 
-> **Status:** the project is at the template stage. `data/dataset_split.csv` and notebooks `01`-`06` are empty placeholders; only `00_test.ipynb` has content. They will be filled in as each task is completed.
+> **Status:** Tasks 0-2 are implemented (`01_data_exploration.ipynb`, `02_supervised_cnn.ipynb`, `03_zero_shot_clip.ipynb`), and `data/dataset_split.csv` has been generated and committed. Notebooks `04`-`06` are still empty placeholders and will be filled in as each remaining task is completed.
 
 Once Task 0 (`01_data_exploration.ipynb`) is done, `data/dataset_split.csv` will be generated once and committed. From then on, **never regenerate or edit it after the team has agreed on it**, otherwise results stop being comparable between teammates. Always `git pull` first to get the latest version.
 
@@ -159,7 +159,7 @@ Once Task 0 (`01_data_exploration.ipynb`) is done, `data/dataset_split.csv` will
 
 #### What each notebook generates (in order)
 
-Notebooks `01`-`06` are currently empty templates; this section describes how they should work once implemented. Run them in order from the `notebooks/` folder. Each notebook should read `data/dataset_split.csv` and write to `results/` (and `models/` / `data/processed/` where needed).
+Notebooks `01`-`03` are implemented; `04`-`06` are still empty templates. This section describes how every notebook should work, implemented or not. Run them in order from the `notebooks/` folder. Each notebook should read `data/dataset_split.csv` and write to `results/` (and `models/` / `data/processed/` where needed).
 
 `01_data_exploration.ipynb` creates `data/dataset_split.csv` (image path, label, train/val/test split, duplicate group id) plus audit tables and figures in `results/` (image formats and sizes, class counts, duplicate groups).
 

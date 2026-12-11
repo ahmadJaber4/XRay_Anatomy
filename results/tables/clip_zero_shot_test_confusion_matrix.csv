@@ -1,0 +1,8 @@
+true_label,Chest,Hand,Head,Leg,Neck,Pelvis,Teeth
+Chest,48,0,0,0,4,1,0
+Hand,0,15,0,0,0,0,0
+Head,0,0,10,0,2,0,0
+Leg,0,2,0,22,0,0,0
+Neck,0,0,0,0,13,0,0
+Pelvis,0,0,0,0,24,14,0
+Teeth,0,0,0,0,0,0,34

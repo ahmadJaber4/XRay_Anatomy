@@ -1,0 +1,3 @@
+model,selected_template,accuracy,macro_f1
+CLIP ViT-B/32,a radiograph of the human {},0.8253968253968254,0.8208850426863517
+BiomedCLIP,a radiograph of the human {},0.9206349206349206,0.8937556777096802
