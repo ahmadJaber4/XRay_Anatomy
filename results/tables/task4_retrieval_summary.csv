@@ -1,0 +1,4 @@
+Metric,Score
+Mean Precision@5,0.9500000000000001
+Mean Precision@10,0.8833333333333333
+Mean Average Precision (mAP),0.8811845851883923

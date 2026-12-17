@@ -1,0 +1,13 @@
+Query,Target Class,Precision@5,Precision@10,AP
+class: Chest,Chest,1.0,1.0,0.9820552389468283
+class: Hand,Hand,1.0,1.0,0.9759432234432235
+class: Head,Head,1.0,0.8,0.8716130604288499
+class: Leg,Leg,1.0,0.9,0.8847627293883801
+class: Neck,Neck,1.0,0.9,0.895660058895353
+class: Pelvis,Pelvis,1.0,1.0,0.9058179667252233
+class: Teeth,Teeth,1.0,0.9,0.8687492790622332
+dental panoramic radiograph,Teeth,1.0,1.0,1.0
+hand bone radiograph,Hand,1.0,0.9,0.9698826173826175
+chest radiograph,Chest,1.0,1.0,0.9719692046121083
+pelvic radiograph,Pelvis,0.6,0.5,0.6105817716379679
+lower leg radiograph,Leg,0.8,0.7,0.6371798717379232
