@@ -1,0 +1,2 @@
+model,model_key,condition,seed,run_name,n_images,accuracy,macro_f1,recall_Chest,recall_Hand,recall_Head,recall_Leg,recall_Neck,recall_Pelvis,recall_Teeth
+BiomedCLIP,biomedclip,Random Masked,2026,random_masked_seed_2026,189,0.8994708994708994,0.8712179322062933,0.8867924528301887,1.0,1.0,0.7083333333333334,0.9230769230769231,0.868421052631579,1.0

@@ -1,0 +1,106 @@
+model,condition,seed,run_name,class,recall
+DenseNet-121,Original,,original,Chest,0.9811320754716981
+DenseNet-121,OCR Masked,,ocr_masked,Chest,0.9811320754716981
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Chest,0.9811320754716981
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Chest,0.9811320754716981
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Chest,0.9811320754716981
+CLIP ViT-B/32,Original,,original,Chest,0.9056603773584906
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Chest,0.9245283018867925
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Chest,0.9056603773584906
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Chest,0.9056603773584906
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Chest,0.9245283018867925
+BiomedCLIP,Original,,original,Chest,0.9245283018867925
+BiomedCLIP,OCR Masked,,ocr_masked,Chest,0.9245283018867925
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Chest,0.8867924528301887
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Chest,0.9245283018867925
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Chest,0.8867924528301887
+DenseNet-121,Original,,original,Hand,1.0
+DenseNet-121,OCR Masked,,ocr_masked,Hand,1.0
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Hand,1.0
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Hand,1.0
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Hand,1.0
+CLIP ViT-B/32,Original,,original,Hand,1.0
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Hand,1.0
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Hand,1.0
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Hand,1.0
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Hand,1.0
+BiomedCLIP,Original,,original,Hand,1.0
+BiomedCLIP,OCR Masked,,ocr_masked,Hand,1.0
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Hand,1.0
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Hand,1.0
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Hand,1.0
+DenseNet-121,Original,,original,Head,1.0
+DenseNet-121,OCR Masked,,ocr_masked,Head,1.0
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Head,1.0
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Head,1.0
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Head,1.0
+CLIP ViT-B/32,Original,,original,Head,0.8333333333333334
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Head,0.8333333333333334
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Head,0.8333333333333334
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Head,0.8333333333333334
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Head,0.75
+BiomedCLIP,Original,,original,Head,1.0
+BiomedCLIP,OCR Masked,,ocr_masked,Head,1.0
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Head,1.0
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Head,1.0
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Head,1.0
+DenseNet-121,Original,,original,Leg,0.9583333333333334
+DenseNet-121,OCR Masked,,ocr_masked,Leg,0.9583333333333334
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Leg,0.9583333333333334
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Leg,0.9583333333333334
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Leg,0.9583333333333334
+CLIP ViT-B/32,Original,,original,Leg,0.9166666666666666
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Leg,0.9166666666666666
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Leg,0.9166666666666666
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Leg,0.9166666666666666
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Leg,0.9166666666666666
+BiomedCLIP,Original,,original,Leg,0.6666666666666666
+BiomedCLIP,OCR Masked,,ocr_masked,Leg,0.6666666666666666
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Leg,0.6666666666666666
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Leg,0.6666666666666666
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Leg,0.7083333333333334
+DenseNet-121,Original,,original,Neck,1.0
+DenseNet-121,OCR Masked,,ocr_masked,Neck,1.0
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Neck,1.0
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Neck,1.0
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Neck,1.0
+CLIP ViT-B/32,Original,,original,Neck,1.0
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Neck,1.0
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Neck,1.0
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Neck,1.0
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Neck,1.0
+BiomedCLIP,Original,,original,Neck,0.9230769230769231
+BiomedCLIP,OCR Masked,,ocr_masked,Neck,0.9230769230769231
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Neck,0.9230769230769231
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Neck,0.9230769230769231
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Neck,0.9230769230769231
+DenseNet-121,Original,,original,Pelvis,1.0
+DenseNet-121,OCR Masked,,ocr_masked,Pelvis,1.0
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Pelvis,1.0
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Pelvis,1.0
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Pelvis,1.0
+CLIP ViT-B/32,Original,,original,Pelvis,0.3684210526315789
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Pelvis,0.3684210526315789
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Pelvis,0.34210526315789475
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Pelvis,0.3157894736842105
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Pelvis,0.34210526315789475
+BiomedCLIP,Original,,original,Pelvis,0.9473684210526315
+BiomedCLIP,OCR Masked,,ocr_masked,Pelvis,0.9736842105263158
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Pelvis,0.868421052631579
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Pelvis,0.9210526315789473
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Pelvis,0.868421052631579
+DenseNet-121,Original,,original,Teeth,1.0
+DenseNet-121,OCR Masked,,ocr_masked,Teeth,1.0
+DenseNet-121,Random Masked,42.0,random_masked_seed_42,Teeth,1.0
+DenseNet-121,Random Masked,100.0,random_masked_seed_100,Teeth,1.0
+DenseNet-121,Random Masked,2026.0,random_masked_seed_2026,Teeth,1.0
+CLIP ViT-B/32,Original,,original,Teeth,1.0
+CLIP ViT-B/32,OCR Masked,,ocr_masked,Teeth,1.0
+CLIP ViT-B/32,Random Masked,42.0,random_masked_seed_42,Teeth,1.0
+CLIP ViT-B/32,Random Masked,100.0,random_masked_seed_100,Teeth,1.0
+CLIP ViT-B/32,Random Masked,2026.0,random_masked_seed_2026,Teeth,1.0
+BiomedCLIP,Original,,original,Teeth,1.0
+BiomedCLIP,OCR Masked,,ocr_masked,Teeth,1.0
+BiomedCLIP,Random Masked,42.0,random_masked_seed_42,Teeth,1.0
+BiomedCLIP,Random Masked,100.0,random_masked_seed_100,Teeth,1.0
+BiomedCLIP,Random Masked,2026.0,random_masked_seed_2026,Teeth,1.0

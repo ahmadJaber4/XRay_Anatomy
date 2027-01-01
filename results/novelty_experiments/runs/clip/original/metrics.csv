@@ -1,0 +1,2 @@
+model,model_key,condition,seed,run_name,n_images,accuracy,macro_f1,recall_Chest,recall_Hand,recall_Head,recall_Leg,recall_Neck,recall_Pelvis,recall_Teeth
+CLIP ViT-B/32,clip,Original,,original,189,0.8253968253968254,0.8208850426863517,0.9056603773584906,1.0,0.8333333333333334,0.9166666666666666,1.0,0.3684210526315789,1.0

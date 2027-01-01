@@ -1,0 +1,2 @@
+model,model_key,condition,seed,run_name,n_images,accuracy,macro_f1,recall_Chest,recall_Hand,recall_Head,recall_Leg,recall_Neck,recall_Pelvis,recall_Teeth
+BiomedCLIP,biomedclip,Original,,original,189,0.9206349206349206,0.8937556777096802,0.9245283018867925,1.0,1.0,0.6666666666666666,0.9230769230769231,0.9473684210526315,1.0

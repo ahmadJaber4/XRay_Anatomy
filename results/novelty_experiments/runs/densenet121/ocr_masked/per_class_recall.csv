@@ -1,0 +1,8 @@
+class,recall,support
+Chest,0.9811320754716981,53
+Hand,1.0,15
+Head,1.0,12
+Leg,0.9583333333333334,24
+Neck,1.0,13
+Pelvis,1.0,38
+Teeth,1.0,34

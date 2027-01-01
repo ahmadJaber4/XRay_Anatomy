@@ -1,0 +1,2 @@
+model,model_key,condition,seed,run_name,n_images,accuracy,macro_f1,recall_Chest,recall_Hand,recall_Head,recall_Leg,recall_Neck,recall_Pelvis,recall_Teeth
+DenseNet-121,densenet121,Original,,original,189,0.9894179894179894,0.9924097809628576,0.9811320754716981,1.0,1.0,0.9583333333333334,1.0,1.0,1.0
